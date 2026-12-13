@@ -2,7 +2,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/galileo-nims-earth-biosignature-2026
-- **Zenodo DOI:** *(pending minting)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25166492 (Concept DOI: `10.5281/zenodo.25166491`; Record: https://zenodo.org/records/25166492)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; pipeline implementation, NASA PDS ingestion, statistical analysis, and independent blind `CLEAN_ROOM` refereeing (R1 + R2) were performed with AI assistance; all numbers are reproduced bit-for-bit from public NASA PDS data. Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R2 **`VERDICT: ACCEPT`** (`6/6` pytest passed; 23/23 NASA PDS 32-bit `CHECKSUM` + SHA-256 verified; fresh-clone bit-for-bit reproducibility verified — see `REFEREE_R1.md` and `REFEREE_R2.md`).

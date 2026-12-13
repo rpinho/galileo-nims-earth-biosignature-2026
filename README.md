@@ -1,5 +1,7 @@
 # Blind Disk-Integrated Exoplanet Biosignature Detection on NASA PDS Galileo NIMS Earth, Venus, and Moon Flyby Spectra
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25166492.svg)](https://doi.org/10.5281/zenodo.25166492)
+
 A blind, pre-registered, three-model disk-integrated exoplanet biosignature benchmark applied to **23 verified 408-band `LONG_MAP` (`0.7–5.2 µm`) NASA PDS Galileo NIMS cubes** from the 1990 and 1992 flybys of **Earth** (`GO_1102` Dec 1990 × 6, `GO_1103` Dec 1992 × 3), **Venus** (`GO_1101` Feb 1990 × 7), and the **Moon** (`GO_1102` × 5, `GO_1103` × 2), calibrated on **4,500 strictly out-of-sample pre-unblinding synthetic trials**.
 
 Replicating the classic Sagan et al. (1993) Galileo "Earth as an exoplanet" experiment under strict pre-registration (`FREEZE.md`), the frozen pipeline blindly separates **Earth** from **Venus** and **Moon** via atmospheric redox disequilibrium (**`O2-A 0.762 µm` + `H2O 0.94/1.13 µm` + `CH4 3.31 µm`**) with **`0/14` abiotic false positives** across all native and SNR-degraded trials, while diagnosing real-world instrument saturation, `2.32 µm` vs `3.31 µm` `CH4` continuum convexity, and disk-integrated vegetation red-edge dilution.
@@ -97,6 +99,16 @@ python -m src.run_synthetic_nulls
 python -m src.fetch_pds
 python -m src.run_unblind
 ```
+
+---
+
+## Citation
+
+If you use this code, protocol, or results, please cite:
+
+> Pinho, R. (2026). *Blind Disk-Integrated Exoplanet Biosignature Detection on NASA PDS Galileo NIMS Earth, Venus, and Moon Flyby Spectra (1990–1992)* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25166492 (Concept DOI: `10.5281/zenodo.25166491`).
+
+See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
 ---
 
