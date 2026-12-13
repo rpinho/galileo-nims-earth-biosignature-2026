@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+title: "Blind Disk-Integrated Exoplanet Biosignature Detection on NASA PDS Galileo NIMS Earth, Venus, and Moon Flyby Spectra (1990–1992)"
+message: "If you use this code, protocol, or analysis, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/galileo-nims-earth-biosignature-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  A blind, pre-registered, three-model disk-integrated exoplanet biosignature
+  benchmark applied to 23 verified 408-band LONG_MAP (0.7–5.2 µm) NASA PDS
+  Galileo NIMS spectral cubes from the 1990 and 1992 flybys of Earth (9 cubes,
+  8 unsaturated), Venus (7 tubes), and the Moon (7 cubes/tubes), calibrated on
+  4,500 strictly out-of-sample synthetic null and injection trials prior to
+  unblinding. Model A (continuum-removed matched-filter Intersection-Union Test
+  requiring simultaneous O2-A 0.762 µm, H2O 0.94/1.13 µm, and CH4 3.31 µm)
+  detects 8/8 unsaturated Earth cubes (8/9 all Earth) vs 0/7 Venus and 0/7 Moon
+  (AUROC = 1.0000 unsaturated / 0.9405 all 23). Model C (synthetic-trained
+  L2-logistic classifier with 300-shuffle circular-shift wavelength permutation
+  test, sharing Model A's local matched-filter frontend) detects 7/8 unsaturated
+  Earth cubes and 0/14 abiotic cubes (AUROC = 1.0000 unsaturated / 0.9206 all
+  23). Global Beer-Lambert Model B is explicitly retired after degrading on real
+  cloud continua (3/9 Earth, 2/7 Venus FP, AUROC = 0.6429). Real-data analysis
+  diagnoses why CH4 2.32 µm fails on real Earth (H2O continuum convexity) while
+  CH4 3.31 µm succeeds on 8/8 unsaturated Earth cubes, and quantifies 1992
+  Australia localized vegetation red-edge (median z_VRE = +2.20, 54.2% > 2σ) vs
+  disk-integrated cloud/ocean dilution (z_VRE = 0.32). Audited to VERDICT:
+  ACCEPT in Round 2 by an independent blind CLEAN_ROOM referee. Directed by
+  Ricardo Pinho; pipeline implementation, statistical analysis, and independent
+  blind CLEAN_ROOM refereeing were performed with AI assistance; all numbers
+  are reproduced bit-for-bit from public NASA PDS data and locked by 6 pytest
+  regression tests. Not externally peer-reviewed.
+keywords:
+  - exoplanets
+  - biosignatures
+  - Galileo NIMS
+  - NASA PDS
+  - redox disequilibrium
+  - oxygen A-band
+  - methane
+  - vegetation red edge
+  - Earth as an exoplanet
+  - open science

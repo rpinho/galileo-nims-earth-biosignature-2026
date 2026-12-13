@@ -1,0 +1,1561 @@
+{
+  "elapsed_sec": 77.64,
+  "n_cubes": 23,
+  "summary_native": {
+    "EARTH": {
+      "n_cubes": 9,
+      "det_a": 8,
+      "det_b": 3,
+      "det_c": 7,
+      "det_consensus": 7,
+      "mean_score_a": 2.5156,
+      "mean_logbf_b": 52.9556,
+      "mean_prob_c": 0.7768
+    },
+    "VENUS": {
+      "n_cubes": 7,
+      "det_a": 0,
+      "det_b": 2,
+      "det_c": 0,
+      "det_consensus": 0,
+      "mean_score_a": 0.0,
+      "mean_logbf_b": 2.2441,
+      "mean_prob_c": 0.0924
+    },
+    "MOON": {
+      "n_cubes": 7,
+      "det_a": 0,
+      "det_b": 0,
+      "det_c": 0,
+      "det_consensus": 0,
+      "mean_score_a": 0.061,
+      "mean_logbf_b": -5.4527,
+      "mean_prob_c": 0.1308
+    }
+  },
+  "native_results": [
+    {
+      "filename": "vevlmb01.qut",
+      "target": "VENUS",
+      "volume": "GO_1101",
+      "n_good_pixels": 16,
+      "n_total_pixels": 740,
+      "filter_mode": "saturation_fallback",
+      "median_iof_1um": 0.0113,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 0.0,
+        "z_ch4": 1.0257,
+        "z_co2": 0.0,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.0,
+          "H2O_094": -1.21505,
+          "H2O_113": -0.60773,
+          "CO2_158": -0.012,
+          "CO2_201": -0.31797,
+          "CH4_232": 0.0577,
+          "CH4_331": 0.10755,
+          "VRE": -0.76767
+        },
+        "band_z": {
+          "O2_076": 0.0,
+          "H2O_094": -6.7347,
+          "H2O_113": -2.326,
+          "CO2_158": -0.0363,
+          "CO2_201": -2.3783,
+          "CH4_232": 0.2475,
+          "CH4_331": 1.4447,
+          "VRE": -0.4238
+        }
+      },
+      "model_b": {
+        "log_bf": 0.0,
+        "detected": false,
+        "tau_o2": 2.41542,
+        "tau_h2o": 0.0,
+        "tau_co2": 2.27549,
+        "tau_ch4": 0.08033,
+        "amp_vre": 0.44078,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.08485,
+        "p_perm": 0.50218,
+        "detected": false,
+        "logit": -2.3782
+      }
+    },
+    {
+      "filename": "vevft202.qut",
+      "target": "VENUS",
+      "volume": "GO_1101",
+      "n_good_pixels": 2,
+      "n_total_pixels": 140,
+      "filter_mode": "saturation_fallback",
+      "median_iof_1um": 0.00438,
+      "consensus_detected": false,
+      "n_votes": 1,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 0.0,
+        "z_ch4": 2.0434,
+        "z_co2": 0.0,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.0,
+          "H2O_094": 0.0,
+          "H2O_113": 0.0,
+          "CO2_158": 0.0,
+          "CO2_201": -0.17777,
+          "CH4_232": 0.0,
+          "CH4_331": 0.29013,
+          "VRE": 0.0
+        },
+        "band_z": {
+          "O2_076": 0.0,
+          "H2O_094": 0.0,
+          "H2O_113": 0.0,
+          "CO2_158": 0.0,
+          "CO2_201": -0.4185,
+          "CH4_232": 0.0,
+          "CH4_331": 3.1437,
+          "VRE": 0.0
+        }
+      },
+      "model_b": {
+        "log_bf": 17.2356,
+        "detected": true,
+        "tau_o2": 12.49489,
+        "tau_h2o": 0.39646,
+        "tau_co2": 2.75558,
+        "tau_ch4": 0.46387,
+        "amp_vre": 2.40339,
+        "best_h0_name": "H0_ch4_only"
+      },
+      "model_c": {
+        "prob_bio": 0.09108,
+        "p_perm": 0.10204,
+        "detected": false,
+        "logit": -2.3005
+      }
+    },
+    {
+      "filename": "vevft203.qut",
+      "target": "VENUS",
+      "volume": "GO_1101",
+      "n_good_pixels": 2,
+      "n_total_pixels": 140,
+      "filter_mode": "saturation_fallback",
+      "median_iof_1um": 0.00279,
+      "consensus_detected": false,
+      "n_votes": 1,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 0.8995,
+        "z_ch4": 7.1326,
+        "z_co2": 0.0,
+        "z_vre": 2.8097,
+        "band_depths": {
+          "O2_076": 0.0,
+          "H2O_094": -1.00041,
+          "H2O_113": 1.07438,
+          "CO2_158": 0.0,
+          "CO2_201": -0.87292,
+          "CH4_232": 0.0,
+          "CH4_331": 0.5425,
+          "VRE": 2.26998
+        },
+        "band_z": {
+          "O2_076": 0.0,
+          "H2O_094": -1.6235,
+          "H2O_113": 1.7989,
+          "CO2_158": 0.0,
+          "CO2_201": -1.8192,
+          "CH4_232": 0.0,
+          "CH4_331": 10.9732,
+          "VRE": 2.8097
+        }
+      },
+      "model_b": {
+        "log_bf": 16.7644,
+        "detected": true,
+        "tau_o2": 1.47651,
+        "tau_h2o": 0.27014,
+        "tau_co2": 2.58893,
+        "tau_ch4": 0.49287,
+        "amp_vre": 0.93356,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.20783,
+        "p_perm": 0.06878,
+        "detected": false,
+        "logit": -1.3381
+      }
+    },
+    {
+      "filename": "vevft210.qut",
+      "target": "VENUS",
+      "volume": "GO_1101",
+      "n_good_pixels": 4,
+      "n_total_pixels": 140,
+      "filter_mode": "saturation_fallback",
+      "median_iof_1um": 0.01147,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 0.2619,
+        "z_ch4": 1.8518,
+        "z_co2": 0.0,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.0,
+          "H2O_094": -0.47482,
+          "H2O_113": 0.32182,
+          "CO2_158": 0.0,
+          "CO2_201": 0.0,
+          "CH4_232": 0.0,
+          "CH4_331": 0.31503,
+          "VRE": 0.0
+        },
+        "band_z": {
+          "O2_076": 0.0,
+          "H2O_094": -0.9832,
+          "H2O_113": 0.5238,
+          "CO2_158": 0.0,
+          "CO2_201": 0.0,
+          "CH4_232": 0.0,
+          "CH4_331": 2.849,
+          "VRE": 0.0
+        }
+      },
+      "model_b": {
+        "log_bf": -5.0275,
+        "detected": false,
+        "tau_o2": 1.46657,
+        "tau_h2o": 1.07007,
+        "tau_co2": 2.04212,
+        "tau_ch4": 0.02472,
+        "amp_vre": 0.0,
+        "best_h0_name": "H0_co2_h2o"
+      },
+      "model_c": {
+        "prob_bio": 0.09596,
+        "p_perm": 0.34899,
+        "detected": false,
+        "logit": -2.243
+      }
+    },
+    {
+      "filename": "vevft212.qut",
+      "target": "VENUS",
+      "volume": "GO_1101",
+      "n_good_pixels": 5,
+      "n_total_pixels": 140,
+      "filter_mode": "saturation_fallback",
+      "median_iof_1um": 0.01395,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 0.0891,
+        "z_ch4": 1.7825,
+        "z_co2": 2.8488,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.0,
+          "H2O_094": 0.06496,
+          "H2O_113": -0.15383,
+          "CO2_158": 0.0,
+          "CO2_201": 0.74096,
+          "CH4_232": 0.5229,
+          "CH4_331": 0.01967,
+          "VRE": -0.861
+        },
+        "band_z": {
+          "O2_076": 0.0,
+          "H2O_094": 0.1782,
+          "H2O_113": -0.3694,
+          "CO2_158": 0.0,
+          "CO2_201": 5.6977,
+          "CH4_232": 4.8475,
+          "CH4_331": 0.1322,
+          "VRE": -2.2872
+        }
+      },
+      "model_b": {
+        "log_bf": -6.3763,
+        "detected": false,
+        "tau_o2": 0.24055,
+        "tau_h2o": 0.31956,
+        "tau_co2": 1.57059,
+        "tau_ch4": 0.2193,
+        "amp_vre": 0.0,
+        "best_h0_name": "H0_co2_h2o"
+      },
+      "model_c": {
+        "prob_bio": 0.01793,
+        "p_perm": 0.98305,
+        "detected": false,
+        "logit": -4.0034
+      }
+    },
+    {
+      "filename": "vevgli01.qut",
+      "target": "VENUS",
+      "volume": "GO_1101",
+      "n_good_pixels": 2,
+      "n_total_pixels": 140,
+      "filter_mode": "saturation_fallback",
+      "median_iof_1um": 0.00831,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 0.0,
+        "z_ch4": 1.246,
+        "z_co2": 1.5853,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.0,
+          "H2O_094": 0.0,
+          "H2O_113": 0.0,
+          "CO2_158": 0.0,
+          "CO2_201": 0.54401,
+          "CH4_232": 0.0,
+          "CH4_331": 0.33373,
+          "VRE": 0.0
+        },
+        "band_z": {
+          "O2_076": 0.0,
+          "H2O_094": 0.0,
+          "H2O_113": 0.0,
+          "CO2_158": 0.0,
+          "CO2_201": 3.1706,
+          "CH4_232": 0.0,
+          "CH4_331": 1.917,
+          "VRE": 0.0
+        }
+      },
+      "model_b": {
+        "log_bf": -1.5573,
+        "detected": false,
+        "tau_o2": 8.3916,
+        "tau_h2o": 0.5559,
+        "tau_co2": 1.15953,
+        "tau_ch4": 0.0,
+        "amp_vre": 1.87399,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.0579,
+        "p_perm": 0.97802,
+        "detected": false,
+        "logit": -2.7893
+      }
+    },
+    {
+      "filename": "vevglb04.qut",
+      "target": "VENUS",
+      "volume": "GO_1101",
+      "n_good_pixels": 10,
+      "n_total_pixels": 80,
+      "filter_mode": "saturation_fallback",
+      "median_iof_1um": 0.00562,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 0.3158,
+        "z_ch4": 0.0,
+        "z_co2": 0.1337,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": -0.70102,
+          "H2O_094": -0.92476,
+          "H2O_113": 0.17648,
+          "CO2_158": 0.04223,
+          "CO2_201": -0.22283,
+          "CH4_232": -1.44667,
+          "CH4_331": -0.10572,
+          "VRE": -0.89533
+        },
+        "band_z": {
+          "O2_076": -1.7528,
+          "H2O_094": -1.5,
+          "H2O_113": 0.6316,
+          "CO2_158": 0.2675,
+          "CO2_201": -1.2086,
+          "CH4_232": -4.3855,
+          "CH4_331": -0.6302,
+          "VRE": -1.6831
+        }
+      },
+      "model_b": {
+        "log_bf": -5.3305,
+        "detected": false,
+        "tau_o2": 0.54225,
+        "tau_h2o": 0.30533,
+        "tau_co2": 0.73336,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.0,
+        "best_h0_name": "H0_co2_h2o"
+      },
+      "model_c": {
+        "prob_bio": 0.09126,
+        "p_perm": 0.57944,
+        "detected": false,
+        "logit": -2.2984
+      }
+    },
+    {
+      "filename": "e1wgms02.qub",
+      "target": "EARTH",
+      "volume": "GO_1102",
+      "n_good_pixels": 1993,
+      "n_total_pixels": 15158,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.03405,
+      "consensus_detected": false,
+      "n_votes": 1,
+      "model_a": {
+        "score_a": 2.6613,
+        "detected": true,
+        "z_o2": 7.9648,
+        "z_h2o": 10.44,
+        "z_ch4": 2.6613,
+        "z_co2": 0.8575,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.11695,
+          "H2O_094": 0.51462,
+          "H2O_113": 0.59977,
+          "CO2_158": -0.04674,
+          "CO2_201": 0.10027,
+          "CH4_232": -0.191,
+          "CH4_331": 0.68958,
+          "VRE": -0.18249
+        },
+        "band_z": {
+          "O2_076": 7.9648,
+          "H2O_094": 8.6522,
+          "H2O_113": 12.2278,
+          "CO2_158": -1.3317,
+          "CO2_201": 1.7149,
+          "CH4_232": -6.4027,
+          "CH4_331": 4.0942,
+          "VRE": -3.2971
+        }
+      },
+      "model_b": {
+        "log_bf": -0.859,
+        "detected": false,
+        "tau_o2": 0.26458,
+        "tau_h2o": 2.71739,
+        "tau_co2": 0.84219,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.03941,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.80468,
+        "p_perm": 0.0211,
+        "detected": false,
+        "logit": 1.4158
+      }
+    },
+    {
+      "filename": "e1wgms07.qub",
+      "target": "EARTH",
+      "volume": "GO_1102",
+      "n_good_pixels": 1308,
+      "n_total_pixels": 13552,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.0379,
+      "consensus_detected": true,
+      "n_votes": 2,
+      "model_a": {
+        "score_a": 3.6336,
+        "detected": true,
+        "z_o2": 4.7016,
+        "z_h2o": 11.2226,
+        "z_ch4": 3.6336,
+        "z_co2": 0.4495,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.11229,
+          "H2O_094": 0.48936,
+          "H2O_113": 0.57209,
+          "CO2_158": -0.04288,
+          "CO2_201": 0.05399,
+          "CH4_232": -0.21936,
+          "CH4_331": 0.71171,
+          "VRE": -0.20935
+        },
+        "band_z": {
+          "O2_076": 4.7016,
+          "H2O_094": 8.7522,
+          "H2O_113": 13.6929,
+          "CO2_158": -1.0053,
+          "CO2_201": 0.8989,
+          "CH4_232": -5.1249,
+          "CH4_331": 5.5901,
+          "VRE": -3.5779
+        }
+      },
+      "model_b": {
+        "log_bf": -4.8828,
+        "detected": false,
+        "tau_o2": 0.35967,
+        "tau_h2o": 2.87979,
+        "tau_co2": 0.82955,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.0,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.96996,
+        "p_perm": 0.00422,
+        "detected": true,
+        "logit": 3.4748
+      }
+    },
+    {
+      "filename": "e1wgm10a.qub",
+      "target": "EARTH",
+      "volume": "GO_1102",
+      "n_good_pixels": 840,
+      "n_total_pixels": 8648,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.03503,
+      "consensus_detected": true,
+      "n_votes": 3,
+      "model_a": {
+        "score_a": 2.347,
+        "detected": true,
+        "z_o2": 5.4084,
+        "z_h2o": 11.2168,
+        "z_ch4": 2.347,
+        "z_co2": 0.8914,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.1104,
+          "H2O_094": 0.53473,
+          "H2O_113": 0.59801,
+          "CO2_158": -0.05253,
+          "CO2_201": 0.10815,
+          "CH4_232": -0.16457,
+          "CH4_331": 0.71971,
+          "VRE": -0.23325
+        },
+        "band_z": {
+          "O2_076": 5.4084,
+          "H2O_094": 9.4679,
+          "H2O_113": 12.9657,
+          "CO2_158": -1.0376,
+          "CO2_201": 1.7827,
+          "CH4_232": -5.13,
+          "CH4_331": 3.6107,
+          "VRE": -4.5011
+        }
+      },
+      "model_b": {
+        "log_bf": 16.6489,
+        "detected": true,
+        "tau_o2": 0.32336,
+        "tau_h2o": 3.20045,
+        "tau_co2": 1.20604,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.1184,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.80551,
+        "p_perm": 0.01688,
+        "detected": true,
+        "logit": 1.4211
+      }
+    },
+    {
+      "filename": "e1wgms21.qub",
+      "target": "EARTH",
+      "volume": "GO_1102",
+      "n_good_pixels": 401,
+      "n_total_pixels": 3658,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.03587,
+      "consensus_detected": true,
+      "n_votes": 2,
+      "model_a": {
+        "score_a": 2.2382,
+        "detected": true,
+        "z_o2": 2.7368,
+        "z_h2o": 11.3191,
+        "z_ch4": 2.2382,
+        "z_co2": 1.2594,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.07024,
+          "H2O_094": 0.54146,
+          "H2O_113": 0.61871,
+          "CO2_158": -0.08294,
+          "CO2_201": 0.10449,
+          "CH4_232": -0.12162,
+          "CH4_331": 0.72261,
+          "VRE": -0.23832
+        },
+        "band_z": {
+          "O2_076": 2.7368,
+          "H2O_094": 8.2171,
+          "H2O_113": 14.4212,
+          "CO2_158": -1.3595,
+          "CO2_201": 2.5189,
+          "CH4_232": -3.9795,
+          "CH4_331": 3.4434,
+          "VRE": -4.5972
+        }
+      },
+      "model_b": {
+        "log_bf": -3.0285,
+        "detected": false,
+        "tau_o2": 0.52675,
+        "tau_h2o": 2.48072,
+        "tau_co2": 1.26036,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.06713,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.8461,
+        "p_perm": 0.01266,
+        "detected": true,
+        "logit": 1.7043
+      }
+    },
+    {
+      "filename": "e1wgm24e.qub",
+      "target": "EARTH",
+      "volume": "GO_1102",
+      "n_good_pixels": 308,
+      "n_total_pixels": 2430,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.03581,
+      "consensus_detected": true,
+      "n_votes": 2,
+      "model_a": {
+        "score_a": 2.2676,
+        "detected": true,
+        "z_o2": 2.8448,
+        "z_h2o": 9.0353,
+        "z_ch4": 2.2676,
+        "z_co2": 0.9382,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.13093,
+          "H2O_094": 0.52783,
+          "H2O_113": 0.60242,
+          "CO2_158": -0.06719,
+          "CO2_201": 0.1155,
+          "CH4_232": -0.14387,
+          "CH4_331": 0.71582,
+          "VRE": -0.07619
+        },
+        "band_z": {
+          "O2_076": 2.8448,
+          "H2O_094": 7.7382,
+          "H2O_113": 10.3324,
+          "CO2_158": -1.401,
+          "CO2_201": 1.8764,
+          "CH4_232": -3.5229,
+          "CH4_331": 3.4886,
+          "VRE": -0.8932
+        }
+      },
+      "model_b": {
+        "log_bf": -4.8828,
+        "detected": false,
+        "tau_o2": 0.34677,
+        "tau_h2o": 2.87409,
+        "tau_co2": 1.54377,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.0,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.7897,
+        "p_perm": 0.01688,
+        "detected": true,
+        "logit": 1.3231
+      }
+    },
+    {
+      "filename": "e1wgms30.qub",
+      "target": "EARTH",
+      "volume": "GO_1102",
+      "n_good_pixels": 162,
+      "n_total_pixels": 2756,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.03234,
+      "consensus_detected": true,
+      "n_votes": 2,
+      "model_a": {
+        "score_a": 3.1577,
+        "detected": true,
+        "z_o2": 5.0821,
+        "z_h2o": 7.1417,
+        "z_ch4": 3.1577,
+        "z_co2": 1.5398,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.13759,
+          "H2O_094": 0.35646,
+          "H2O_113": 0.43647,
+          "CO2_158": -0.09228,
+          "CO2_201": 0.10978,
+          "CH4_232": -0.28212,
+          "CH4_331": 0.72049,
+          "VRE": -0.41225
+        },
+        "band_z": {
+          "O2_076": 5.0821,
+          "H2O_094": 9.8077,
+          "H2O_113": 4.4757,
+          "CO2_158": -1.2995,
+          "CO2_201": 3.0795,
+          "CH4_232": -9.4785,
+          "CH4_331": 4.858,
+          "VRE": -5.4467
+        }
+      },
+      "model_b": {
+        "log_bf": -4.8828,
+        "detected": false,
+        "tau_o2": 0.30596,
+        "tau_h2o": 1.97106,
+        "tau_co2": 1.30139,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.0,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.79242,
+        "p_perm": 0.01266,
+        "detected": true,
+        "logit": 1.3396
+      }
+    },
+    {
+      "filename": "e2wandes.qut",
+      "target": "EARTH",
+      "volume": "GO_1103",
+      "n_good_pixels": 195,
+      "n_total_pixels": 940,
+      "filter_mode": "saturation_fallback",
+      "median_iof_1um": 0.06604,
+      "consensus_detected": false,
+      "n_votes": 1,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 0.0,
+        "z_ch4": 0.7256,
+        "z_co2": 0.0,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.0,
+          "H2O_094": 0.0,
+          "H2O_113": 0.0,
+          "CO2_158": 0.0,
+          "CO2_201": 0.0,
+          "CH4_232": 0.0,
+          "CH4_331": 0.88608,
+          "VRE": 0.0
+        },
+        "band_z": {
+          "O2_076": 0.0,
+          "H2O_094": 0.0,
+          "H2O_113": 0.0,
+          "CO2_158": 0.0,
+          "CO2_201": 0.0,
+          "CH4_232": 0.0,
+          "CH4_331": 1.1164,
+          "VRE": 0.0
+        }
+      },
+      "model_b": {
+        "log_bf": 467.1328,
+        "detected": true,
+        "tau_o2": 13.71629,
+        "tau_h2o": 2.15885,
+        "tau_co2": 0.45364,
+        "tau_ch4": 0.18423,
+        "amp_vre": 17.24013,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.08754,
+        "p_perm": 0.79333,
+        "detected": false,
+        "logit": -2.344
+      }
+    },
+    {
+      "filename": "e2wausie.qub",
+      "target": "EARTH",
+      "volume": "GO_1103",
+      "n_good_pixels": 6747,
+      "n_total_pixels": 26406,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.03346,
+      "consensus_detected": true,
+      "n_votes": 3,
+      "model_a": {
+        "score_a": 3.5675,
+        "detected": true,
+        "z_o2": 5.5639,
+        "z_h2o": 11.5363,
+        "z_ch4": 3.5675,
+        "z_co2": 0.0,
+        "z_vre": 0.3179,
+        "band_depths": {
+          "O2_076": 0.1273,
+          "H2O_094": 0.55114,
+          "H2O_113": 0.57957,
+          "CO2_158": -0.07036,
+          "CO2_201": -0.01041,
+          "CH4_232": -0.21149,
+          "CH4_331": 0.66044,
+          "VRE": 0.02104
+        },
+        "band_z": {
+          "O2_076": 5.5639,
+          "H2O_094": 8.4568,
+          "H2O_113": 14.6158,
+          "CO2_158": -1.8002,
+          "CO2_201": -0.2674,
+          "CH4_232": -8.2822,
+          "CH4_331": 5.4884,
+          "VRE": 0.3179
+        }
+      },
+      "model_b": {
+        "log_bf": 16.2372,
+        "detected": true,
+        "tau_o2": 0.22893,
+        "tau_h2o": 1.82314,
+        "tau_co2": 0.31613,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.08533,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.97277,
+        "p_perm": 0.00422,
+        "detected": true,
+        "logit": 3.5757
+      }
+    },
+    {
+      "filename": "e2wgms03.qub",
+      "target": "EARTH",
+      "volume": "GO_1103",
+      "n_good_pixels": 117,
+      "n_total_pixels": 7275,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.04248,
+      "consensus_detected": true,
+      "n_votes": 2,
+      "model_a": {
+        "score_a": 2.7677,
+        "detected": true,
+        "z_o2": 2.7677,
+        "z_h2o": 9.5967,
+        "z_ch4": 3.4202,
+        "z_co2": 0.0,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.13564,
+          "H2O_094": 0.58675,
+          "H2O_113": 0.73732,
+          "CO2_158": -0.05446,
+          "CO2_201": -0.29101,
+          "CH4_232": -0.41674,
+          "CH4_331": 0.64738,
+          "VRE": -0.15162
+        },
+        "band_z": {
+          "O2_076": 2.7677,
+          "H2O_094": 7.4547,
+          "H2O_113": 11.7387,
+          "CO2_158": -0.4932,
+          "CO2_201": -3.7857,
+          "CH4_232": -7.1419,
+          "CH4_331": 5.2619,
+          "VRE": -1.6367
+        }
+      },
+      "model_b": {
+        "log_bf": -4.8828,
+        "detected": false,
+        "tau_o2": 0.4167,
+        "tau_h2o": 2.54833,
+        "tau_co2": 0.37237,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.0,
+        "best_h0_name": "H0_o2_only"
+      },
+      "model_c": {
+        "prob_bio": 0.92248,
+        "p_perm": 0.00422,
+        "detected": true,
+        "logit": 2.4766
+      }
+    },
+    {
+      "filename": "e1liod10.qub",
+      "target": "MOON",
+      "volume": "GO_1102",
+      "n_good_pixels": 63,
+      "n_total_pixels": 1968,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.02533,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.6089,
+        "z_h2o": 0.0,
+        "z_ch4": 0.7766,
+        "z_co2": 0.0,
+        "z_vre": 6.3798,
+        "band_depths": {
+          "O2_076": 0.01557,
+          "H2O_094": -0.169,
+          "H2O_113": -0.04492,
+          "CO2_158": -0.05019,
+          "CO2_201": -0.03965,
+          "CH4_232": 0.02551,
+          "CH4_331": -0.1183,
+          "VRE": 0.11917
+        },
+        "band_z": {
+          "O2_076": 0.6089,
+          "H2O_094": -7.0152,
+          "H2O_113": -3.4837,
+          "CO2_158": -3.1886,
+          "CO2_201": -5.2944,
+          "CH4_232": 2.219,
+          "CH4_331": -1.4226,
+          "VRE": 6.3798
+        }
+      },
+      "model_b": {
+        "log_bf": 0.0,
+        "detected": false,
+        "tau_o2": 0.06338,
+        "tau_h2o": 0.0,
+        "tau_co2": 0.0,
+        "tau_ch4": 0.02031,
+        "amp_vre": 0.22655,
+        "best_h0_name": "H0_bare"
+      },
+      "model_c": {
+        "prob_bio": 0.24651,
+        "p_perm": 0.1519,
+        "detected": false,
+        "logit": -1.1173
+      }
+    },
+    {
+      "filename": "e1leod11.qub",
+      "target": "MOON",
+      "volume": "GO_1102",
+      "n_good_pixels": 34,
+      "n_total_pixels": 1974,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.02591,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 0.0,
+        "z_ch4": 0.0,
+        "z_co2": 0.9259,
+        "z_vre": 1.3166,
+        "band_depths": {
+          "O2_076": -0.03795,
+          "H2O_094": -0.10367,
+          "H2O_113": -0.00925,
+          "CO2_158": 0.03052,
+          "CO2_201": -0.06835,
+          "CH4_232": -0.06958,
+          "CH4_331": -0.04903,
+          "VRE": 0.03838
+        },
+        "band_z": {
+          "O2_076": -2.4945,
+          "H2O_094": -6.8086,
+          "H2O_113": -0.6131,
+          "CO2_158": 1.8518,
+          "CO2_201": -2.5424,
+          "CH4_232": -2.4054,
+          "CH4_331": -0.9239,
+          "VRE": 1.3166
+        }
+      },
+      "model_b": {
+        "log_bf": 0.0,
+        "detected": false,
+        "tau_o2": 0.05291,
+        "tau_h2o": 0.0,
+        "tau_co2": 0.0,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.29825,
+        "best_h0_name": "H0_bare"
+      },
+      "model_c": {
+        "prob_bio": 0.10431,
+        "p_perm": 0.50855,
+        "detected": false,
+        "logit": -2.1502
+      }
+    },
+    {
+      "filename": "e1lpod12.qub",
+      "target": "MOON",
+      "volume": "GO_1102",
+      "n_good_pixels": 12,
+      "n_total_pixels": 1763,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.02301,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 1.9553,
+        "z_ch4": 0.0,
+        "z_co2": 0.0,
+        "z_vre": 1.3073,
+        "band_depths": {
+          "O2_076": -0.03405,
+          "H2O_094": -0.1331,
+          "H2O_113": 0.21164,
+          "CO2_158": -0.02846,
+          "CO2_201": -0.19083,
+          "CH4_232": -0.03929,
+          "CH4_331": -0.17831,
+          "VRE": 0.26617
+        },
+        "band_z": {
+          "O2_076": -0.3003,
+          "H2O_094": -1.6582,
+          "H2O_113": 3.9106,
+          "CO2_158": -0.183,
+          "CO2_201": -1.7747,
+          "CH4_232": -0.4134,
+          "CH4_331": -1.6501,
+          "VRE": 1.3073
+        }
+      },
+      "model_b": {
+        "log_bf": -10.5966,
+        "detected": false,
+        "tau_o2": 0.09608,
+        "tau_h2o": 0.0,
+        "tau_co2": 0.0,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.34542,
+        "best_h0_name": "H0_bare"
+      },
+      "model_c": {
+        "prob_bio": 0.16475,
+        "p_perm": 0.26991,
+        "detected": false,
+        "logit": -1.6233
+      }
+    },
+    {
+      "filename": "e1lrod13.qub",
+      "target": "MOON",
+      "volume": "GO_1102",
+      "n_good_pixels": 2,
+      "n_total_pixels": 1482,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.02271,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.3451,
+        "z_h2o": 0.2551,
+        "z_ch4": 0.0,
+        "z_co2": 0.4456,
+        "z_vre": 1.8193,
+        "band_depths": {
+          "O2_076": 0.05279,
+          "H2O_094": 0.04274,
+          "H2O_113": -0.14201,
+          "CO2_158": -0.23352,
+          "CO2_201": 0.06371,
+          "CH4_232": 0.0,
+          "CH4_331": 0.0,
+          "VRE": 0.49919
+        },
+        "band_z": {
+          "O2_076": 0.3451,
+          "H2O_094": 0.5103,
+          "H2O_113": -0.5898,
+          "CO2_158": -1.0837,
+          "CO2_201": 0.8912,
+          "CH4_232": 0.0,
+          "CH4_331": 0.0,
+          "VRE": 1.8193
+        }
+      },
+      "model_b": {
+        "log_bf": -10.287,
+        "detected": false,
+        "tau_o2": 0.05305,
+        "tau_h2o": 0.0,
+        "tau_co2": 0.0,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.39525,
+        "best_h0_name": "H0_bare"
+      },
+      "model_c": {
+        "prob_bio": 0.12131,
+        "p_perm": 0.09341,
+        "detected": false,
+        "logit": -1.9801
+      }
+    },
+    {
+      "filename": "e1lfo14b.qub",
+      "target": "MOON",
+      "volume": "GO_1102",
+      "n_good_pixels": 30,
+      "n_total_pixels": 784,
+      "filter_mode": "saturation_fallback",
+      "median_iof_1um": 0.01578,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.4271,
+        "detected": false,
+        "z_o2": 1.2594,
+        "z_h2o": 2.5516,
+        "z_ch4": 0.4271,
+        "z_co2": 0.0,
+        "z_vre": 0.0,
+        "band_depths": {
+          "O2_076": 0.21054,
+          "H2O_094": 0.29132,
+          "H2O_113": 0.35635,
+          "CO2_158": -0.72886,
+          "CO2_201": -0.06285,
+          "CH4_232": 0.36233,
+          "CH4_331": -0.9146,
+          "VRE": -0.83754
+        },
+        "band_z": {
+          "O2_076": 1.2594,
+          "H2O_094": 3.4491,
+          "H2O_113": 1.6542,
+          "CO2_158": -3.1488,
+          "CO2_201": -0.8611,
+          "CH4_232": 1.2203,
+          "CH4_331": -3.0268,
+          "VRE": -3.5237
+        }
+      },
+      "model_b": {
+        "log_bf": -6.0223,
+        "detected": false,
+        "tau_o2": 0.69084,
+        "tau_h2o": 0.0,
+        "tau_co2": 0.0,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.0,
+        "best_h0_name": "H0_bare"
+      },
+      "model_c": {
+        "prob_bio": 0.12271,
+        "p_perm": 0.37131,
+        "detected": false,
+        "logit": -1.967
+      }
+    },
+    {
+      "filename": "e2llnmos.qut",
+      "target": "MOON",
+      "volume": "GO_1103",
+      "n_good_pixels": 117,
+      "n_total_pixels": 4800,
+      "filter_mode": "strict",
+      "median_iof_1um": 0.02579,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 0.6954,
+        "z_ch4": 2.9296,
+        "z_co2": 0.0,
+        "z_vre": 2.2936,
+        "band_depths": {
+          "O2_076": -0.05551,
+          "H2O_094": -0.00173,
+          "H2O_113": 0.02248,
+          "CO2_158": -0.01167,
+          "CO2_201": -0.09718,
+          "CH4_232": 0.11077,
+          "CH4_331": -0.07,
+          "VRE": 0.07382
+        },
+        "band_z": {
+          "O2_076": -3.0567,
+          "H2O_094": -0.0977,
+          "H2O_113": 1.3907,
+          "CO2_158": -0.2327,
+          "CO2_201": -2.3552,
+          "CH4_232": 8.3703,
+          "CH4_331": -1.8696,
+          "VRE": 2.2936
+        }
+      },
+      "model_b": {
+        "log_bf": 0.0,
+        "detected": false,
+        "tau_o2": 0.0,
+        "tau_h2o": 0.0,
+        "tau_co2": 0.0,
+        "tau_ch4": 0.03902,
+        "amp_vre": 0.26519,
+        "best_h0_name": "H0_bare"
+      },
+      "model_c": {
+        "prob_bio": 0.04216,
+        "p_perm": 0.80169,
+        "detected": false,
+        "logit": -3.1233
+      }
+    },
+    {
+      "filename": "e2lncal1.qut",
+      "target": "MOON",
+      "volume": "GO_1103",
+      "n_good_pixels": 6,
+      "n_total_pixels": 100,
+      "filter_mode": "saturation_fallback",
+      "median_iof_1um": 0.01746,
+      "consensus_detected": false,
+      "n_votes": 0,
+      "model_a": {
+        "score_a": 0.0,
+        "detected": false,
+        "z_o2": 0.0,
+        "z_h2o": 0.2334,
+        "z_ch4": 0.0,
+        "z_co2": 0.4224,
+        "z_vre": 1.3664,
+        "band_depths": {
+          "O2_076": 0.0,
+          "H2O_094": -1.43355,
+          "H2O_113": 0.11437,
+          "CO2_158": 0.29593,
+          "CO2_201": 0.0,
+          "CH4_232": -0.50883,
+          "CH4_331": -0.09708,
+          "VRE": 0.63747
+        },
+        "band_z": {
+          "O2_076": 0.0,
+          "H2O_094": -5.4627,
+          "H2O_113": 0.4668,
+          "CO2_158": 0.8448,
+          "CO2_201": 0.0,
+          "CH4_232": -1.6389,
+          "CH4_331": -0.5506,
+          "VRE": 1.3664
+        }
+      },
+      "model_b": {
+        "log_bf": -11.263,
+        "detected": false,
+        "tau_o2": 0.0,
+        "tau_h2o": 0.0,
+        "tau_co2": 0.0,
+        "tau_ch4": 0.0,
+        "amp_vre": 0.38678,
+        "best_h0_name": "H0_bare"
+      },
+      "model_c": {
+        "prob_bio": 0.11356,
+        "p_perm": 0.15094,
+        "detected": false,
+        "logit": -2.0549
+      }
+    }
+  ],
+  "snr_degradation": {
+    "100": {
+      "EARTH": {
+        "rate_a": 0.7556,
+        "rate_b": 0.0222,
+        "rate_c": 0.8889,
+        "rate_consensus": 0.7556,
+        "n_evals": 180
+      },
+      "VENUS": {
+        "rate_a": 0.0,
+        "rate_b": 0.2786,
+        "rate_c": 0.0,
+        "rate_consensus": 0.0,
+        "n_evals": 140
+      },
+      "MOON": {
+        "rate_a": 0.0,
+        "rate_b": 0.0,
+        "rate_c": 0.0,
+        "rate_consensus": 0.0,
+        "n_evals": 140
+      }
+    },
+    "50": {
+      "EARTH": {
+        "rate_a": 0.7278,
+        "rate_b": 0.0167,
+        "rate_c": 0.8778,
+        "rate_consensus": 0.7278,
+        "n_evals": 180
+      },
+      "VENUS": {
+        "rate_a": 0.0,
+        "rate_b": 0.2286,
+        "rate_c": 0.0,
+        "rate_consensus": 0.0,
+        "n_evals": 140
+      },
+      "MOON": {
+        "rate_a": 0.0,
+        "rate_b": 0.0,
+        "rate_c": 0.0,
+        "rate_consensus": 0.0,
+        "n_evals": 140
+      }
+    },
+    "20": {
+      "EARTH": {
+        "rate_a": 0.4056,
+        "rate_b": 0.0056,
+        "rate_c": 0.7611,
+        "rate_consensus": 0.4111,
+        "n_evals": 180
+      },
+      "VENUS": {
+        "rate_a": 0.0,
+        "rate_b": 0.1071,
+        "rate_c": 0.0,
+        "rate_consensus": 0.0,
+        "n_evals": 140
+      },
+      "MOON": {
+        "rate_a": 0.0,
+        "rate_b": 0.0,
+        "rate_c": 0.0,
+        "rate_consensus": 0.0,
+        "n_evals": 140
+      }
+    },
+    "10": {
+      "EARTH": {
+        "rate_a": 0.1444,
+        "rate_b": 0.0,
+        "rate_c": 0.4944,
+        "rate_consensus": 0.1444,
+        "n_evals": 180
+      },
+      "VENUS": {
+        "rate_a": 0.0,
+        "rate_b": 0.0143,
+        "rate_c": 0.0,
+        "rate_consensus": 0.0,
+        "n_evals": 140
+      },
+      "MOON": {
+        "rate_a": 0.0,
+        "rate_b": 0.0,
+        "rate_c": 0.0,
+        "rate_consensus": 0.0,
+        "n_evals": 140
+      }
+    },
+    "5": {
+      "EARTH": {
+        "rate_a": 0.0556,
+        "rate_b": 0.0,
+        "rate_c": 0.1722,
+        "rate_consensus": 0.0556,
+        "n_evals": 180
+      },
+      "VENUS": {
+        "rate_a": 0.0,
+        "rate_b": 0.0,
+        "rate_c": 0.0,
+        "rate_consensus": 0.0,
+        "n_evals": 140
+      },
+      "MOON": {
+        "rate_a": 0.0,
+        "rate_b": 0.0,
+        "rate_c": 0.0,
+        "rate_consensus": 0.0,
+        "n_evals": 140
+      }
+    }
+  },
+  "injection_controls": {
+    "n_hosts": 14,
+    "n_recovered_consensus": 3,
+    "details": [
+      {
+        "host_filename": "vevlmb01.qut",
+        "host_target": "VENUS",
+        "consensus_detected": false,
+        "score_a": 0.0,
+        "log_bf": 6.2153,
+        "prob_bio": 0.08231
+      },
+      {
+        "host_filename": "vevft202.qut",
+        "host_target": "VENUS",
+        "consensus_detected": false,
+        "score_a": 0.0,
+        "log_bf": 17.5472,
+        "prob_bio": 0.09573
+      },
+      {
+        "host_filename": "vevft203.qut",
+        "host_target": "VENUS",
+        "consensus_detected": false,
+        "score_a": 0.0,
+        "log_bf": 34.9791,
+        "prob_bio": 0.23112
+      },
+      {
+        "host_filename": "vevft210.qut",
+        "host_target": "VENUS",
+        "consensus_detected": false,
+        "score_a": 0.0,
+        "log_bf": -3.5985,
+        "prob_bio": 0.10543
+      },
+      {
+        "host_filename": "vevft212.qut",
+        "host_target": "VENUS",
+        "consensus_detected": false,
+        "score_a": 0.0,
+        "log_bf": -4.6086,
+        "prob_bio": 0.01766
+      },
+      {
+        "host_filename": "vevgli01.qut",
+        "host_target": "VENUS",
+        "consensus_detected": false,
+        "score_a": 0.0,
+        "log_bf": -2.1957,
+        "prob_bio": 0.05978
+      },
+      {
+        "host_filename": "vevglb04.qut",
+        "host_target": "VENUS",
+        "consensus_detected": false,
+        "score_a": 0.0,
+        "log_bf": -4.8983,
+        "prob_bio": 0.10704
+      },
+      {
+        "host_filename": "e1liod10.qub",
+        "host_target": "MOON",
+        "consensus_detected": true,
+        "score_a": 9.3745,
+        "log_bf": 720.0077,
+        "prob_bio": 0.99891
+      },
+      {
+        "host_filename": "e1leod11.qub",
+        "host_target": "MOON",
+        "consensus_detected": true,
+        "score_a": 5.3349,
+        "log_bf": 101.0523,
+        "prob_bio": 0.99851
+      },
+      {
+        "host_filename": "e1lpod12.qub",
+        "host_target": "MOON",
+        "consensus_detected": false,
+        "score_a": 1.5176,
+        "log_bf": -1.9558,
+        "prob_bio": 0.68914
+      },
+      {
+        "host_filename": "e1lrod13.qub",
+        "host_target": "MOON",
+        "consensus_detected": false,
+        "score_a": 0.0,
+        "log_bf": -3.7254,
+        "prob_bio": 0.21613
+      },
+      {
+        "host_filename": "e1lfo14b.qub",
+        "host_target": "MOON",
+        "consensus_detected": false,
+        "score_a": 0.5486,
+        "log_bf": -4.8827,
+        "prob_bio": 0.13557
+      },
+      {
+        "host_filename": "e2llnmos.qut",
+        "host_target": "MOON",
+        "consensus_detected": true,
+        "score_a": 12.4917,
+        "log_bf": 125.1982,
+        "prob_bio": 0.99998
+      },
+      {
+        "host_filename": "e2lncal1.qut",
+        "host_target": "MOON",
+        "consensus_detected": false,
+        "score_a": 0.0,
+        "log_bf": -6.2669,
+        "prob_bio": 0.14117
+      }
+    ]
+  }
+}
